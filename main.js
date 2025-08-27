@@ -1,17 +1,17 @@
 const images = [
   {
     id: "Bulbasaur",
-    original: "/Pokedex/ImagesPokemon/250px-0001Bulbasaur.png",
+    original: "./images/250px-0001Bulbasaur.png",
     selected: "./images/clickBulbasaur.png",
   },
   {
     id: "Charmander",
-    original: "/Pokedex/ImagesPokemon/250px-0004Charmander.png",
+    original: "./images/250px-0004Charmander.png",
     selected: "./images/clickCharmander.png",
   },
   {
     id: "Squirtle",
-    original: "/Pokedex/ImagesPokemon/250px-0007Squirtle.png",
+    original: "./images/250px-0007Squirtle.png",
     selected: "./images/clickSquirtle.png",
   },
 ];
