@@ -1,0 +1,90 @@
+/* 
+Color palette
+*/
+
+/* 
+header
+h1
+main
+article
+h2
+p
+img
+.grass
+.fire
+.water
+#Bulbasaur
+#Charmander
+#Squirtle
+*/
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f9f9f9;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: #505050;
+}
+
+header {
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100svw;
+}
+
+h1 {
+  border: 5px solid #505050;
+  padding: 15px;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin: 50px auto;
+}
+
+article {
+  text-align: center;
+  margin: 15px;
+  padding: 15px;
+  border: 5px solid;
+  color: #f9f9f9;
+}
+
+img {
+  height: 150px;
+}
+
+img:hover {
+  /* cursor: url("/Innleveringer/images/Poké_Ball_ZA_Art.png"); */
+  cursor: pointer;
+}
+
+h2 {
+  font-size: large;
+}
+
+.grass {
+  border-color: darkgreen;
+  background-color: green;
+}
+
+.fire {
+  border-color: darkred;
+  background-color: red;
+}
+
+.water {
+  border-color: darkblue;
+  background-color: blue;
+}
+
+/* #Bulbasaur:hover {
+} */
